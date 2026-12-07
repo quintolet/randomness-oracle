@@ -70,5 +70,5 @@ It can only do as prescribed by [its source code](https://github.com/quintolet/r
 
 [blackhole]: https://github.com/ninegua/ic-blackhole
 [Candid]: https://github.com/dfinity/candid
-[ptodj-lqaaa-aaaah-qaeaq-cai]: https://ic.rocks/principal/ptodj-lqaaa-aaaah-qaeaq-cai
+[ptodj-lqaaa-aaaah-qaeaq-cai]: https://dashboard.internetcomputer.org/canister/ptodj-lqaaa-aaaah-qaeaq-cai
 [Internet Computer]: https://internetcomputer.org
